@@ -1,0 +1,12 @@
+## start keyboard node by following command:
+
+``` $rosrun dragon transformation_demo.py ```
+
+## basic usage:
+ 
+1. rotor arming (start to turn on the rotor): **``` r ```**
+2. takeoff: **``` t ```**
+3. landing: **``` l ```**
+4. rotor stop/ emergency stop: **``` h ```**
+
+**note**: rotor arming is necessary before takeoff!
