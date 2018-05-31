@@ -9,4 +9,4 @@
 3. landing: **``` l ```**
 4. rotor stop/ emergency stop: **``` h ```**
 
-**note**: rotor arming is necessary before takeoff!
+**note**: rotor arming is necessary before takeoff! you can see the message ``` START RES From AERIAL ROBOT ``` from bringup terminal.
