@@ -1,0 +1,6 @@
+# Tips for Jetson TX1/TX2
+## Install opencv3 with cuda option 
+
+Reference: http://robotx.osaka/2018/01/05/build-ros-kinetic-opencv3-package-for-jetson-tx2/
+
+**Note**: we have remove the already installed ros-kinetic-opencv3 package
