@@ -1,13 +1,13 @@
-今使ているmotion captureはOptitrack社の[Prime13](http://www.mocap.jp/optitrack/products/prime-13/)と[Prime13W](http://www.mocap.jp/optitrack/products/prime-13w/)である。
+#### Product:  Optitrack [Prime13](http://www.mocap.jp/optitrack/products/prime-13/) and [Prime13W](http://www.mocap.jp/optitrack/products/prime-13w/)。
 
-Motiveのバージョンは1.7.5である。
+#### Motive Version: 1.7.5。
 
-使用およびキャリブレーション方法は下記のこととリンクの図を参照されたし
+#### Calibration:
 1. set the THR for prim13W from 255 to 100, since the wanding ball is too small.
+![](https://github.com/tongtybj/aerial_robot/blob/documentation/images/mocap_calib1.png)
+
 2. set ground plane: 50mm
+![](https://github.com/tongtybj/aerial_robot/blob/documentation/images/mocap_calib2.png)
 
-
-
-ROSとの連携は以下のリンクを参照されたし
-
+#### How to use in ROS:
 https://github.com/tuw-cpsg/tuw-cpsg.github.io/tree/master/tutorials/optitrack-and-ros
