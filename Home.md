@@ -1,16 +1,24 @@
 # Introduction
 Development of special aerial robot which has multilinked structure. \
-**More detail**: http://www.jsk.t.u-tokyo.ac.jp/research.html
-
+**More Detail**: http://www.jsk.t.u-tokyo.ac.jp/research.html
+# General Configuration:
+   **configuration via rosserial**: check [this page](https://github.com/tongtybj/aerial_robot/wiki/rosserial)
 # Robots
+   ## Hydrus
+   - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/devel/robots/hydrus/README.md)
+   ## Dragon: 
+   - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/devel/robots/dragon/README.md)
+   - special configuration: check [this page](https://github.com/tongtybj/aerial_robot/wiki/dragon).
+
+# MCU development
+   - location: check [aerial_robot_nerve](https://github.com/tongtybj/aerial_robot/blob/devel/aerial_robot_nerve/README.md)
+   - SDK: [True Studio](https://github.com/tongtybj/aerial_robot/wiki/MCU-development)
 
 # Network
+   - communication between remote PC and on-board processor: check [this page](https://github.com/tongtybj/aerial_robot/wiki/network)
+   - motion capture: check [this page](https://github.com/tongtybj/aerial_robot/wiki/Motion-Capture)
 
 # Module
-- sensor
-- on-board processor
-
-# Main Features
-* [aerial_robot_nerve](https://github.com/tongtybj/aerial_robot/blob/devel/aerial_robot_nerve/README.md)
-* [hydrus](https://github.com/tongtybj/aerial_robot/blob/devel/robots/dragon/README.md)
-* [dragon](https://github.com/tongtybj/aerial_robot/blob/devel/robots/hydrus/README.md)
+- [sensors](https://github.com/tongtybj/aerial_robot/wiki/sensors)
+- [actuators](https://github.com/tongtybj/aerial_robot/wiki/actuators)
+- [on-board processors](https://github.com/tongtybj/aerial_robot/wiki/onboard_procesors)
