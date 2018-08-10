@@ -15,6 +15,8 @@ There is a router connect all device (e.g. remote pc, on-board processor) as sho
 - Jetson TX2で確かめる。
 - estimate_mode:=0と1はsensor fusion をしているので、上記の問題が起きない。今のHydrusはそういう状況。
 
-### 2. Ad-hoc mode 
+======================================================================================================
+
+### 2. Ad-hoc mode (Old)
 The remote pc is directly connected with on-board processor (which is the host of this ad-hoc mode). For `estimate_mode = 2`, which is the mode only depends on the motion capture, should only use this network. For instance, the current dragon robot can only use Ad-hoc mode for motion capture.
 
