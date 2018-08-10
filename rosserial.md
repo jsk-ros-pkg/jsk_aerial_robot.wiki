@@ -38,13 +38,13 @@ int32[] data
 ---
 bool success
 ```
-- change the servo speed (commad ID: 4) on local index 0 servo of No.4 neuron.
+- change the servo speed (commad ID: 4) on local index 0 servo of No.4 neuron.\
 ` $ rosserive call /set_board_info spinal/SetBoardInfo “command: 4 data: [4, 0, 10]” `
 
--  modify the servo gains (P: 2500, I: 100, D:3000) on local index 3 (4th) servo of No.3 neuron.
+-  modify the servo gains (P: 2500, I: 100, D:3000) on local index 3 (4th) servo of No.3 neuron.\
 ` $ rosserive call /set_board_info spinal/SetBoardInfo  “command: 3 data: [3, 3, 2500, 100, 3000]” ` 
 
-- set the local index 3 servo of No.2 neuron to 2047 (neutral point).
+- set the local index 3 servo of No.2 neuron to 2047 (neutral point).\
 ` $ rosserive call /set_board_info spinal/SetBoardInfo “command: 2 data: [2, 3, 2047]” `
 
 ### servo torque enable/disable
