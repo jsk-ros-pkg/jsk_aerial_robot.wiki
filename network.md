@@ -3,17 +3,17 @@ There is a router connect all device (e.g. remote pc, on-board processor) as sho
 ![](https://github.com/tongtybj/aerial_robot/blob/documentation/images/network2.jpg)
  For `estimate_mode = 0` and `estimate_mode = 1`, which is the mode use on-board IMU for sensor fusion (kalman filter), can use this network. This mode can enable all devices connected to the internet.
 
-#### The discussion about wifi-infra mode
-**問題**: estimate_mode:=2 (つまりmocapのみ、kalman filterなし)の場合、上記のネットワークの方法では、飛行制御の不安定性がみられる。一方、PCをホストとするアドホックネットワーク場合(i.e. euclid)
+   #### The discussion about wifi-infra mode
+    問題: estimate_mode:=2 (つまりmocapのみ、kalman filterなし)の場合、上記のネットワークの方法では、飛行制御の不安定性がみられる。一方、PCをホストとするアドホックネットワーク場合(i.e. euclid)
 
-**原因**: 
-- 速度項を求める時の微分処理を行うときに時間のズレ＋ノイズによって発生していると考えられる。
-- intel euclidも内部アンテナを使っているため、5Ghz帯のwifiの速度があまり早くないと考えられる。
+    原因: 
+    - 速度項を求める時の微分処理を行うときに時間のズレ＋ノイズによって発生していると考えられる。
+    - intel euclidも内部アンテナを使っているため、5Ghz帯のwifiの速度があまり早くないと考えられる。
 
-**対処**: 
-- estimate_mode:=2を必要とする場合(e.g. Dragonの場合)は、上記の方法ではなくPCをホストと古いアドホックネットワークの方法を使う。今のDragonはそうしている。その場合、mocapのlaunch fileは手元のリモートPC上で上げる。
-- Jetson TX2で確かめる。
-- estimate_mode:=0と1はsensor fusion をしているので、上記の問題が起きない。今のHydrusはそういう状況。
+    対処: 
+    - estimate_mode:=2を必要とする場合(e.g. Dragonの場合)は、上記の方法ではなくPCをホストと古いアドホックネットワークの方法を使う。今のDragonはそうしている。その場合、mocapのlaunch fileは手元のリモートPC上で上げる。
+    - Jetson TX2で確かめる。
+    - estimate_mode:=0と1はsensor fusion をしているので、上記の問題が起きない。今のHydrusはそういう状況。
 
 ======================================================================================================
 
