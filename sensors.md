@@ -8,4 +8,7 @@ About ``` UBLOXマイクロM8N GPSコンパスモジュール ```
 I2C SLC(RED,COMPASS), I2C SDA(COMPASS), VCC (5V) RX, TX, GNG
 ```
 Use [u-center](https://www.u-blox.com/ja/product/u-center-windows) to reconfigure the u-blox module.
-The configuration is under preparation. Please use images in **```screenshot```**to explain.
+Please check following images to find the correct configuration.
+![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox1.png) 
+![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox2.png) 
+![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox3.png) 
