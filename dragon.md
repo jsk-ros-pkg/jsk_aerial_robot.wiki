@@ -1,0 +1,76 @@
+## servo ID in each link:
+joint_yaw: 1 \
+joint_pitch: 2 \
+gimbal_pitch: 3 \
+gimbal_roll: 4 
+
+**note**: servo ID in `spinal/SetBoardConfig` : minus 1 (-1) from servo ID in each link (e.g. joint_yaw: 0)
+
+## inital phase:
+ - check servo state by following command:
+` $ rostopic echo /servo/states -c`
+
+```
+stamp: 
+  secs: 1491045517
+  nsecs:  35114374
+servos: 
+  - 
+    index: 0
+    angle: 4069
+    temp: 30
+    load: -3
+    error: 0
+  - 
+    index: 1
+    angle: 2010
+    temp: 30
+    load: 9
+    error: 0
+  - 
+    index: 4
+    angle: 4085
+    temp: 28
+    load: -8
+    error: 0
+  - 
+    index: 5
+    angle: 2038
+    temp: 32
+    load: -9
+    error: 0
+  - 
+    index: 8
+    angle: 4065
+    temp: 29
+    load: 8
+    error: 0
+  - 
+    index: 9
+    angle: 2039
+    temp: 30
+    load: -7
+    error: 0
+---
+```
+**Note**: the angle should be around 5, if the true joint angle is -1.57[rad], or should be around 4095 if the true joint angle is 1.57[rad].
+
+- set the local index 1 servo of No.2 neuron to 5 (neutral point).
+
+## calibration 
+### joint 
+#### guarantee the enough tension for each joint, using the clamp as shown in following figure.
+![](https://github.com/tongtybj/aerial_robot/blob/documentation/images/dragon_clamp.jpg)
+
+#### yaw: using following command (for neuron id 2) at the joint angles is ideally -1.57[rad]
+`$ rosserive call /set_board_info spinal/SetBoardInfo “command: 2 data: [2, 0, 5]”  ` \
+**Note**: set a small offset (e.g. 5) from the true value 0, because of the different gear ratio.
+
+### pitch: using following command (for neuron id 2)  at the joint angles is ideally 0[rad]
+`$ rosserive call /set_board_info spinal/SetBoardInfo “command: 2 data: [2, 1, 2047]”  `
+
+### gimbal
+#### use following tool to make sure the gimbal module is level against the ground, then use following command.
+![](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gimbal_tool.jpg)
+`$ rosserive call /set_board_info spinal/SetBoardInfo “command: 2 data: [2, 2, 2047]”  ` \
+`$ rosserive call /set_board_info spinal/SetBoardInfo “command: 2 data: [2, 3, 2047]”  `
