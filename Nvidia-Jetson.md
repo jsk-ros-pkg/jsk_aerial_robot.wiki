@@ -1,4 +1,8 @@
 # Tips for Jetson TX1/TX2
+
+## Hack repository
+Reference: https://github.com/jetsonhacks
+
 ## Install opencv3 with cuda option 
 
 Reference: http://robotx.osaka/2018/01/05/build-ros-kinetic-opencv3-package-for-jetson-tx2/
