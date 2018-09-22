@@ -4,3 +4,9 @@
 Reference: http://robotx.osaka/2018/01/05/build-ros-kinetic-opencv3-package-for-jetson-tx2/
 
 **Note**: we have remove the already installed ros-kinetic-opencv3 package
+
+## Use carrier board Orbitty for Jetson TX2
+
+Reference: https://furushchev.ru/kb/2-HACKS/5-TX2-Orbitty.html
+
+**Note** : the problem of usb driver 
