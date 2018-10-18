@@ -12,3 +12,9 @@ Please check following images to find the correct configuration.
 ![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox1.png) 
 ![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox2.png) 
 ![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox3.png) 
+
+### udev setting:
+1. Execute `$ sudo udevadm info -a /dev/ttyUSBX` to get information. X is your device's number. The example is following:
+```
+$ sudo udevadm info -a /dev/ttyUSB0
+$ 
