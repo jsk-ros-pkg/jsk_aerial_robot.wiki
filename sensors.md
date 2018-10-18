@@ -14,8 +14,9 @@ Please check following images to find the correct configuration.
 ![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox3.png) 
 
 ### udev setting:
-1. Execute `$ sudo udevadm info -a /dev/ttyUSBX` to get information. X is your device's number. The example is following:
+1. Execute `$ sudo udevadm info -a /dev/ttyUSBX` to get information of your device. X is your device's number. An example is following:
 <details><summary>example</summary><div>
+
 ```
 $ sudo udevadm info -a /dev/ttyUSB0
 Udevadm info starts with the device specified by the devpath and then
@@ -128,4 +129,16 @@ and the attributes from one single parent device.
 </div></details>
 
 
-2. Create `99-aerial-robot-dev.rules` at `/etc/udev/rules.d/`
+2. Create `99-aerial-robot-dev.rules` at `/etc/udev/rules.d/` as follows:
+```
+KERNEL=="ttyUSB*",  ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A907HR6F", SYMLINK+="flight_controller"
+ACTION=="add", SUBSYSTEM=="usb-serial", DRIVER=="ftdi_sio", ATTR{latency_timer}="1"
+```
+Then reboot your device.
+
+The numbers of `idVendor`, `idProduct` and `serial` should be modified correctly referring to the result of 1.
+
+3. If you don't have permission to use `/dev/ttyUSB*`, do this:
+`$ sudo adduser [username] dialout`
+
+Then reboot your device.
