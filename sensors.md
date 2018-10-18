@@ -138,7 +138,8 @@ Then reboot your device.
 
 The numbers of `idVendor`, `idProduct` and `serial` should be modified correctly referring to the result of 1.
 
-3. If you don't have permission to use `/dev/ttyUSB*`, do this:
+3. If you don't have permission to use `/dev/ttyUSB*`, do
+
 `$ sudo adduser [username] dialout`
 
 Then reboot your device.
