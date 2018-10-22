@@ -22,3 +22,6 @@ Development of special aerial robot which has multilinked structure. \
 - [sensors](https://github.com/tongtybj/aerial_robot/wiki/sensors)
 - [actuators](https://github.com/tongtybj/aerial_robot/wiki/actuators)
 - [on-board processors](https://github.com/tongtybj/aerial_robot/wiki/onboard_procesors)
+
+# Bloom
+https://github.com/tongtybj/aerial_robot/wiki/bloom
