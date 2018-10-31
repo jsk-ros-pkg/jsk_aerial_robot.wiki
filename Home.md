@@ -10,6 +10,8 @@ Development of special aerial robot which has multilinked structure. \
    - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/devel/robots/dragon/README.md)
    - special configuration: check [this page](https://github.com/tongtybj/aerial_robot/wiki/dragon).
 
+   ## Visualization:
+   - [interactive marker](https://github.com/tongtybj/aerial_robot/wiki/interactive_marker)
 # MCU development
    - location: check [aerial_robot_nerve](https://github.com/tongtybj/aerial_robot/blob/devel/aerial_robot_nerve/README.md)
    - SDK: [True Studio](https://github.com/tongtybj/aerial_robot/wiki/MCU-development)
