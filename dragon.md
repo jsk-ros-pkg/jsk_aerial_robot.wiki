@@ -7,6 +7,142 @@ gimbal_roll: 4
 **note**: servo ID in `spinal/SetBoardConfig` : minus 1 (-1) from servo ID in each link (e.g. joint_yaw: 0)
 
 ## inital phase:
+- check all neuron state by following command:
+`$ rosservice call /get_board_info "{}" `
+
+```
+boards: 
+  - 
+    slave_id: 1
+    imu_send_data_flag: 0
+    servos: 
+      - 
+        id: 1
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 10
+        current_limit: 648
+        send_data_flag: 1
+      - 
+        id: 2
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 10
+        current_limit: 648
+        send_data_flag: 1
+      - 
+        id: 3
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 0
+        current_limit: 0
+        send_data_flag: 0
+      - 
+        id: 4
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 16000
+        profile_velocity: 110
+        current_limit: 0
+        send_data_flag: 0
+  - 
+    slave_id: 2
+    imu_send_data_flag: 0
+    servos: 
+      - 
+        id: 1
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 10
+        current_limit: 648
+        send_data_flag: 1
+      - 
+        id: 2
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 10
+        current_limit: 648
+        send_data_flag: 1
+      - 
+        id: 3
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 0
+        current_limit: 0
+        send_data_flag: 0
+      - 
+        id: 4
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 16000
+        profile_velocity: 110
+        current_limit: 0
+        send_data_flag: 0
+  - 
+    slave_id: 3
+    imu_send_data_flag: 0
+    servos: 
+      - 
+        id: 1
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 10
+        current_limit: 648
+        send_data_flag: 1
+      - 
+        id: 2
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 10
+        current_limit: 648
+        send_data_flag: 1
+      - 
+        id: 3
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 0
+        current_limit: 0
+        send_data_flag: 0
+      - 
+        id: 4
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 16000
+        profile_velocity: 110
+        current_limit: 0
+        send_data_flag: 0
+  - 
+    slave_id: 4
+    imu_send_data_flag: 0
+    servos: 
+      - 
+        id: 3
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 3000
+        profile_velocity: 0
+        current_limit: 0
+        send_data_flag: 0
+      - 
+        id: 4
+        p_gain: 2500
+        i_gain: 100
+        d_gain: 16000
+        profile_velocity: 110
+        current_limit: 0
+        send_data_flag: 0
+```
+
+
  - check servo state by following command:
 ` $ rostopic echo /servo/states -c`
 
