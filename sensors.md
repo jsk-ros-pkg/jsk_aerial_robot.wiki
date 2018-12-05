@@ -9,9 +9,9 @@ I2C SLC(RED,COMPASS), I2C SDA(COMPASS), VCC (5V) RX, TX, GNG
 ```
 Use [u-center](https://www.u-blox.com/ja/product/u-center-windows) to reconfigure the u-blox module.
 Please check following images to find the correct configuration.
-![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox1.png) 
-![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox2.png) 
-![test](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gps_ublox3.png) 
+![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox1.png) 
+![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox2.png) 
+![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox3.png) 
 
 ### udev setting:
 1. Execute `$ sudo udevadm info -a /dev/ttyUSBX` to get information of your device. X is your device's number. An example is following:
