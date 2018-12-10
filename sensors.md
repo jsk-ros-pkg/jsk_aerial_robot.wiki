@@ -143,3 +143,11 @@ The numbers of `idVendor`, `idProduct` and `serial` should be modified correctly
 `$ sudo adduser [username] dialout`
 
 Then reboot your device.
+
+### ZED stereo camera
+#### how to reset the visual odometry during flight:
+execute following commands in order:
+```
+$ rosservice call /zed/reset_tracking "{}"
+$ rosservice call /zed/reset_odometry "{}" 
+```
