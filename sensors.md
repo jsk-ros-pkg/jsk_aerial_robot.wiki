@@ -1,5 +1,6 @@
 ### LeddarOne 
-Please check the document： https://www.robotshop.com/media/files/pdf2/rb-led-02-04_-_54a0025-2_leddar_one_user_guide_-_2016-09-01.pdf
+- Please check the document： https://www.robotshop.com/media/files/pdf2/rb-led-02-04_-_54a0025-2_leddar_one_user_guide_-_2016-09-01.pdf
+- Please use `Leddar(TM) Configurator` to update the parameter as shown in following image. This software can only be downloaded after registration in https://support.leddartech.com/, and download the second one `LeddarOneInstaller`
 
 ### GPS:
 we use [blox NEO-M8N series](https://www.u-blox.com/ja/product/neo-m8-series).
