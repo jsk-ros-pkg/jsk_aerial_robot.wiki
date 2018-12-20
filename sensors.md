@@ -1,3 +1,6 @@
+### LeddarOne 
+Please check the document： https://www.robotshop.com/media/files/pdf2/rb-led-02-04_-_54a0025-2_leddar_one_user_guide_-_2016-09-01.pdf
+
 ### GPS:
 we use [blox NEO-M8N series](https://www.u-blox.com/ja/product/neo-m8-series).
 The specific product is [UBLOXマイクロM8N GPSコンパスモジュール](https://hobbyking.com/jp_jp/ublox-micro-m8n-gps-compass-module-1pc.html)
