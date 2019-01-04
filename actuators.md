@@ -15,3 +15,4 @@ general configuration:
 ~~**gains**: [ P: 5000 I: 100 D: 7000]~~
 
 ## thrust rotor 
+- motor specification measurement: See [here](https://github.com/tongtybj/aerial_robot/blob/master/aerial_robot_nerve/motor_test/README.md)
