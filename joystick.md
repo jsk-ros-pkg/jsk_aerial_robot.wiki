@@ -58,36 +58,24 @@ For more information about ps3joy in ros, please check [here](http://wiki.ros.or
 ![PS4joy](http://wiki.ros.org/ps3joy?action=AttachFile&do=get&target=ps3_buttons.jpg)
 
 ### Install for wireless connection
-Please refer to https://retropie.org.uk/forum/topic/2913/guide-use-qtsixa-on-ubuntu-16-04-and-derivatives
+Please refer to http://cryborg.hatenablog.com/entry/2016/09/19/185501
 ```
-$ sudo apt-get install  pyqt4-dev-tools   libusb-dev libjack-dev libbluetooth-dev python-dbus -y
-$ git clone https://github.com/falkTX/qtsixa.git
-$ cd qtsixa
-$ make
-$ sudo make install
+$ sudo pip install ds4drv
 ```
-### Pairing 
-Connect the controller with host PC via USB cable, and run following command:
+### Wireless Pairing 
+- No need to connect the controller with host PC via USB cable 
+- But please check the bluetooth is ON in host PC as shown in following figure:
+- Run following command:
 ```
-$ sudo sixpair
+$ sudo ds4drv
 ```
-
-### Wireless Connection
-Unplug the joystick from the computer, and run following command:
-```
-$ sixad --start
-```
-Press the PS button in the middle of the joystick and the connection will be activated. 
+Press the PS button and `options` simultaneously for more than 10 second, and check whether the controller is blinking. If the led of controller turns to blue than the connection is activated. 
 
 ### Option: start sixad on boots
 edit `/etc/rc.local`, and add following description before `exit 0`
 
-``` sixad --start ```
+``` ds4drv ```
 
-Note: if you can not connect with pc even pressing the PS button, please restart the sixad by following command:
-```
-$ sixad -r
-```
 
 ### Common commands:
 #### the different key bounds of dualshock4 are:
