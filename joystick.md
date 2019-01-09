@@ -26,9 +26,9 @@ Press the PS button in the middle of the joystick and the connection will be act
 
 ### Option: start sixad on boots
 edit `/etc/rc.local`, and add following description before `exit 0`
-
-``` sixad --start ```
-
+``` 
+sixad --start 
+```
 Note: if you can not connect with pc even pressing the PS button, please restart the sixad by following command:
 ```
 $ sixad -r
@@ -73,10 +73,9 @@ Press the PS button and `options` simultaneously for more than 10 second, and ch
 
 ### Option: start sixad on boots
 edit `/etc/rc.local`, and add following description before `exit 0`
-
-``` ds4drv ```
-
-
+``` 
+ds4drv 
+```
 ### Common commands:
 #### the different key bounds of dualshock4 are:
 - `share` in dualshock4 = `start` in dualshock3
