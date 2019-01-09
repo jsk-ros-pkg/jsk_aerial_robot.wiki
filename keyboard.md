@@ -9,3 +9,5 @@ common commands:
 - `l`: landing
 - `f`: force landing (without xy position control, robot will descend slowly)
 - `h`: halt (stop motor immediately )
+- `p`: switch to position control mode
+- `v`: switch to velocity control mode
