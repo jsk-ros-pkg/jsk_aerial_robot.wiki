@@ -44,8 +44,10 @@ $ sixad -r
 - `triangle`: xy(horizontal) velocity control mode
 - `cross(X)`: xy(horizontal) position control mode
 - `cross-down`: xy(horizontal) attitude control mode
-- `left stick horizontal`: movement in world x axis (only available in velocity/attitude control mode)
-- `left stick vertical`: movement in world y axis (only available in velocity/attitude control mode)
+- `left stick vertical`: movement in world x axis (only available in velocity/attitude control mode)
+- `left stick horizontal`: movement in world y axis (only available in velocity/attitude control mode)
+- `left stick vertical` + `L2`: movement in baselink (local) x axis (only available in velocity/attitude control mode)
+- `left stick horizontal` + `L2`: movement in baselink (local) y axis (only available in velocity/attitude control mode)
 - `right stick vertical`: movement in z axis
 - `right stick horizontal` + push `right stick`: movement in yaw axis
 
