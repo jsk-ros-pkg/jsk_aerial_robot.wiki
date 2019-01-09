@@ -55,7 +55,7 @@ $ sixad -r
 For more information about ps3joy in ros, please check [here](http://wiki.ros.org/ps3joy)
 
 ## PlayStation DualShock4
-![PS4joy](http://wiki.ros.org/ps3joy?action=AttachFile&do=get&target=ps3_buttons.jpg)
+![PS4joy](https://github.com/tongtybj/aerial_robot/blob/285bd9c3c5db4bf503a5ac57ff1ef97e58ad3f21/images/ps4joy.png)
 
 ### Install for wireless connection
 Please refer to http://cryborg.hatenablog.com/entry/2016/09/19/185501
@@ -65,7 +65,7 @@ $ sudo pip install ds4drv
 ### Wireless Pairing 
 - No need to connect the controller with host PC via USB cable 
 - But please check the bluetooth is ON in host PC as shown in following figure:
-![bluetooth](http://wiki.ros.org/ps3joy?action=AttachFile&do=get&target=ps3_buttons.jpg)
+![bluetooth](https://github.com/tongtybj/aerial_robot/blob/285bd9c3c5db4bf503a5ac57ff1ef97e58ad3f21/images/bluetooth_setting.png)
 - Run following command:
 ```
 $ sudo ds4drv
