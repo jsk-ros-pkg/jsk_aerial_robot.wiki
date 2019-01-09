@@ -65,6 +65,7 @@ $ sudo pip install ds4drv
 ### Wireless Pairing 
 - No need to connect the controller with host PC via USB cable 
 - But please check the bluetooth is ON in host PC as shown in following figure:
+![bluetooth](http://wiki.ros.org/ps3joy?action=AttachFile&do=get&target=ps3_buttons.jpg)
 - Run following command:
 ```
 $ sudo ds4drv
