@@ -35,21 +35,22 @@ $ sixad -r
 ```
 
 ### Common commands:
-
-- `start`: motor arming (please do this before takeoff)
-- `corss-left + circle`: takeoff (this can be received by robot only after motor arming)
-- `cross-right + squre`: landing
-- `select` (short push): force landing (without xy position control, robot will descend slowly)
-- `select` (long push, > 2.0s): halt (i.e. stop motor immediately )
-- `triangle`: xy(horizontal) velocity control mode
-- `cross(X)`: xy(horizontal) position control mode
-- `cross-down`: xy(horizontal) attitude control mode
-- `left stick vertical`: movement in world x axis (only available in velocity/attitude control mode)
-- `left stick horizontal`: movement in world y axis (only available in velocity/attitude control mode)
-- `left stick vertical` + `L2`: movement in baselink (local) x axis (only available in velocity/attitude control mode)
-- `left stick horizontal` + `L2`: movement in baselink (local) y axis (only available in velocity/attitude control mode)
-- `right stick vertical`: movement in z axis
-- `right stick horizontal` + push `right stick`: movement in yaw axis
+| command  | action |
+|:-:|:-:|
+| `start`| motor arming (please do this before takeoff)|
+| `corss-left + circle` | takeoff (this can be received by robot only after motor arming)|
+| `cross-right + squre`| landing|
+| `select` (short push) | force landing (without xy position control, robot will descend slowly)|
+| `select` (long push, > 2.0s) | halt (i.e. stop motor immediately )|
+| `triangle` | xy(horizontal) velocity control mode|
+| `cross(X)` | xy(horizontal) position control mode|
+| `cross-down`| xy(horizontal) attitude control mode|
+| `left stick vertical`| movement in world x axis (only available in velocity/attitude control mode)|
+| `left stick horizontal`| movement in world y axis (only available in velocity/attitude control mode)|
+| `left stick vertical` + `L2`| movement in baselink (local) x axis (only available in velocity/attitude control mode)|
+| `left stick horizontal` + `L2`| movement in baselink (local) y axis (only available in velocity/attitude control mode) |
+| `right stick vertical`| movement in z axis |
+| `right stick horizontal` + push `right stick`| movement in yaw axis |
 
 For more information about ps3joy in ros, please check [here](http://wiki.ros.org/ps3joy)
 
