@@ -70,7 +70,7 @@ $ sudo pip install ds4drv
 ```
 $ sudo ds4drv
 ```
-Press the PS button and `options` simultaneously for more than 10 second, and check whether the controller is blinking. If the led of controller turns to blue than the connection is activated. 
+Press the PS button and `share` simultaneously for more than 10 second, and check whether the controller is blinking. If the led of controller turns to blue than the connection is activated. 
 
 ### Option: start sixad on boots
 edit `/etc/rc.local`, and add following description before `exit 0`
