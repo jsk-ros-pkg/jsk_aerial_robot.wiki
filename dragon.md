@@ -10,6 +10,7 @@ gimbal_roll: 4
 - check all neuron state by following command:
 `$ rosservice call /get_board_info "{}" `
 
+**Following is the result on 2018.12**
 ```
 boards: 
   - 
@@ -210,3 +211,30 @@ servos:
 ![](https://github.com/tongtybj/aerial_robot/blob/documentation/images/gimbal_tool.jpg)
 `$ rosserive call /set_board_info spinal/SetBoardInfo “command: 2 data: [2, 2, 2047]”  ` \
 `$ rosserive call /set_board_info spinal/SetBoardInfo “command: 2 data: [2, 3, 2047]”  `
+
+## Servo PID gain and velocity
+### joint
+#### XH430-W350R
+- PID gains: [2500, 100, 3000], date: 2017.08
+- velocity: 25, date: 2019.03
+
+### gimbal pitch
+#### MX28-AR
+- PID gains: [2500,100,3000], date: 2017.08
+- velocity: 0, date: 2017.08
+### gimbal roll
+#### MX28-AR (link2, link3)
+- PID gains: [2500,100,16000], date: 2017.08
+- velocity: 110, date: 2017.08
+
+#### XH430-W350R (deprecated)
+- PID gains: [1000,100,2500], date: 2019.03
+- velocity: 0, date: 2019.03
+
+#### XM430-W210R (link1)
+- PID gains: [1500,100,**10000**], date: 2019.05
+- velocity: 110, date: 2019.05
+
+#### XM430-W210R (link4)
+- PID gains: [1500,100,**6000**], date: 2019.05
+- velocity: 110, date: 2019.05
