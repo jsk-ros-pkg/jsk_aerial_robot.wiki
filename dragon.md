@@ -229,7 +229,7 @@ servos:
 
 #### XH430-W350R
 - PID gains: [1000,100,2500], date: 2019.02
-- velocity: 0, date: 2019.02
+- velocity: 0, date: 2019.02 (**note**: this is the max speed, but still slower than other type servo)
 
 #### XM430-W210R (link1), no reduction
 - PID gains: [1500,100,**10000**], date: 2019.05.26
