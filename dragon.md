@@ -227,7 +227,7 @@ servos:
 - PID gains: [2500,100,16000], date: 2017.08
 - velocity: 110, date: 2017.08
 
-#### XH430-W350R (deprecated)
+#### XH430-W350R
 - PID gains: [1000,100,2500], date: 2019.02
 - velocity: 0, date: 2019.02
 
