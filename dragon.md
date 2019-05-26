@@ -228,13 +228,18 @@ servos:
 - velocity: 110, date: 2017.08
 
 #### XH430-W350R (deprecated)
-- PID gains: [1000,100,2500], date: 2019.03
-- velocity: 0, date: 2019.03
+- PID gains: [1000,100,2500], date: 2019.02
+- velocity: 0, date: 2019.02
 
-#### XM430-W210R (link1)
-- PID gains: [1500,100,**10000**], date: 2019.05
-- velocity: 110, date: 2019.05
+#### XM430-W210R (link1), no reduction
+- PID gains: [1500,100,**10000**], date: 2019.05.26
+- velocity: 110, date: 2019.05.26
 
-#### XM430-W210R (link4)
-- PID gains: [1500,100,**6000**], date: 2019.05
-- velocity: 110, date: 2019.05
+#### XM430-W210R (link4), no reduction
+- PID gains: [1500,100,**6000**], date: 2019.05.26
+- velocity: 110, date: 2019.05.26
+
+#### XM430-W210R (link1/link4), with reduction (34-60)
+- PID gains: [1000,100,4000], date: 2019.05.27
+- velocity: 220, date: 2019.05.27
+- with rigid, no any dead zone
