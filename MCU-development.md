@@ -43,7 +43,7 @@ Linux/Windows: http://www.st.com/ja/development-tools/stm32cubemx.html#getsoftwa
 2. Change the `<location>` to the relative path in .project, if necessary.
 2. Add source files(*.c, *.cpp) to project: drag the related folders directly into the "Application" in the Project Explorer. (e.g. "rosserial_stm/test/ros_lib", "Jsk_Lib"). Also note that please check to the "link to files and folders"
 3. Copy main.c to main.cpp and also drag into the `"Application"/"User"` in the Project Explorer. 
-    Delete mian.c in the Project Explorer
+    Delete mian.c in the Project Explorer.  Or you can directly edit `.project` to change from `main.c` to `main.cpp`
 4. Edit the properties of the project: right click the project in the Project Explorer, select "Properties". Select "C/C++ Build" / "Settings". 
    1. change to `arm-atollic-eabi-g++ -c` in "Assembler" and  "C++ Compiler", please **remain** `arm-atollic-eabi-gcc -c` for "C Compiler", and change to `arm-atollic-eabi-g++` for  "C++ linker". Please read [this](http://kaworu.jpn.org/cpp/g++) for the meaning of option `-c`.
    2. Change to "gnu++11(C++11 + nug extensions)" for `C++ Comipler/General`.
