@@ -39,18 +39,19 @@ Linux/Windows: http://www.st.com/ja/development-tools/stm32cubemx.html#getsoftwa
 ## SDK: TrueStudio
 
 ### Initialization  Process for first project building
-1. Edit .project: add "<nature>org.eclipse.cdt.core.ccnature</nature>" to enable cpp files compile; Also have to change the ```<location>``` to the relative path.
+1. ADD line: `"<nature>org.eclipse.cdt.core.ccnature</nature>"` in `.project` to enable cpp files compile; 
+2. Change the `<location>` to the relative path in .project, if necessary.
 2. Add source files(*.c, *.cpp) to project: drag the related folders directly into the "Application" in the Project Explorer. (e.g. "rosserial_stm/test/ros_lib", "Jsk_Lib"). Also note that please check to the "link to files and folders"
-3. Copy main.c to main.cpp and also drag into the "Application"/"User" in the Project Explorer. 
+3. Copy main.c to main.cpp and also drag into the `"Application"/"User"` in the Project Explorer. 
     Delete mian.c in the Project Explorer
 4. Edit the properties of the project: right click the project in the Project Explorer, select "Properties". Select "C/C++ Build" / "Settings". 
-   1. change to arm-atollic-eabi-g++ -c for all command in "Assembler",  "C Compiler", "C++ Compiler" and "C++ linker"
-   2. General: change to "gnu++11(C++11 + nug extensions)" for C++ Comipler.
-   3. add related symbols to "Symbols" of  "C Compiler",  (e.g. __USE_C99_MATH, __arm). Copy the same symbols to "C++ Compiler". Also note that do not add "__cplus_cplus" which is the default symbols of the project.
-   4. add include path in "Directories" of  "C Compiler".  (e.g.: ../../../ros_lib/rosseial_stm/test/ros_lib, ../../../Jsk_Lib) Copy the same paths to "C++ Compiler". 
-   5. Optimization: optimize for debugging (-Og)
+   1. change to `arm-atollic-eabi-g++ -c` in "Assembler" and  "C++ Compiler", please **remain** `arm-atollic-eabi-gcc -c` for "C Compiler", and change to `arm-atollic-eabi-g++` for  "C++ linker". Please read [this](http://kaworu.jpn.org/cpp/g++) for the meaning of option `-c`.
+   2. Change to "gnu++11(C++11 + nug extensions)" for `C++ Comipler/General`.
+   3. Add related symbols to "Symbols" of  "C Compiler",  (e.g. __USE_C99_MATH, __arm). Copy all the symbols to "C++ Compiler". Also note that do not add "__cplus_cplus" which is the default symbols when running `g++`.
+   4. add include path in "Directories" of  "C Compiler".  (e.g.: ../../../ros_lib/rosseial_stm/test/ros_lib, ../../../Jsk_Lib). Copy **all** the paths to "C++ Compiler". 
+   5. change the optimize for debugging (-Og) in `Optimization` 
    6. Can also add lib in "C++ Linker", please check "jsk_ugv"
-
+   7. Please use `extern C` to avoid the conflict C funtion in C++ files. Please read [this](https://aki-yam.hatenablog.com/entry/20081019/1224386522) carefully.
 
 
 
