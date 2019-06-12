@@ -39,6 +39,7 @@ Linux/Windows: http://www.st.com/ja/development-tools/stm32cubemx.html#getsoftwa
 ## SDK: TrueStudio
 
 ### Initialization  Process for first project building
+**note**: `.cproject` is modified from TrueStudio, which has no business with STM32CubeMX. But, `.project` is influenced by STM32CubeMX.
 1. ADD line: `"<nature>org.eclipse.cdt.core.ccnature</nature>"` in `.project` to enable cpp files compile; 
 2. Change the `<location>` to the relative path in .project, if necessary.
 2. Add source files(*.c, *.cpp) to project: drag the related folders directly into the "Application" in the Project Explorer. (e.g. "rosserial_stm/test/ros_lib", "Jsk_Lib"). Also note that please check to the "link to files and folders"
