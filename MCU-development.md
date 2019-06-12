@@ -11,12 +11,12 @@ Linux/Windows: https://atollic.com/resources/download/
        1. general way: `$ cd /opt/Atollic_TrueSTUDIO_for_ARM_x86_64_x.x.x/ide/ & ./TrueSTUDIO`
        2. another way: Add `/opt/Atollic_TrueSTUDIO_for_ARM_x86_64_x.x.x/ide/` to $PATH; move to your project directory where `.project` exists, and run `$ TrueSTUDIO .project`.
  
-2. Emacs Key-bindings
-   1. Select "Help" -> "Install New Software", add following urls:
-      - http://www.mulgasoft.com/emacsplus/e4/update-site
-      - http://www.mulgasoft.com/emacsplus/update-site
-   2. change to emacs keybindings
-      "Window" -> "Reference" -> "General" -> "Keys" -> "Scheme". Select "Emacs+ Scheme"
+~~2. Emacs Key-bindings~~
+   ~~1. Select "Help" -> "Install New Software", add following urls:~~
+      ~~- http://www.mulgasoft.com/emacsplus/e4/update-site~~
+      ~~- http://www.mulgasoft.com/emacsplus/update-site~~
+   ~~2. change to emacs keybindings~~
+      ~~"Window" -> "Reference" -> "General" -> "Keys" -> "Scheme". Select "Emacs+ Scheme"~~
 
 ### Tips:
 1. General compile errors:
