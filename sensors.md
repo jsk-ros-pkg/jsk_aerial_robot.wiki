@@ -157,3 +157,13 @@ execute following commands in order:
 $ rosservice call /zed/reset_tracking "{}"
 $ rosservice call /zed/reset_odometry "{}" 
 ```
+
+### Realsense
+#### For Nvidia Jetson TX2:
+- Please refer to [here](https://github.com/atinfinity/lab/wiki/librealsense-sdk-install-jetsontx2#%E6%9C%80%E6%96%B0%E7%89%88cmake%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB).
+#### Basic command for different sensors:
+  - realsense t265:
+  ```
+  $ roslaunch realsense2_camera rs_t265.launch
+  ```
+  - realsense d435/d435i:
