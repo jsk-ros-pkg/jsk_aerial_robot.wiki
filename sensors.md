@@ -167,10 +167,11 @@ $ rosservice call /zed/reset_odometry "{}"
   $ roslaunch realsense2_camera rs_t265.launch
   ```
   - realsense d435/d435i:
-  - Plane detect:
+  
   ```
 $ roslaunch  aerial_robot_perceptionrealsence.launch enable_pointcloud:=true aligh_depth:=false depth_registered_processing:=true alighn_depth:=true
 ```
+- Plane detect:
 ```
 $ roslaunch aerial_robot_perception　hydrus_ceil_detect_real.launch nodelet_manager_name:=/camera/realsense2_camera_manager launch_manager:=false cloud_input:=/camera/depth_registered/points camera_info:=/camera/depth/camera_info
   ```
