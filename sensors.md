@@ -4,11 +4,12 @@
      - installer: `LeddarOneInstaller`
      - download from website: https://support.leddartech.com/ (please registration first)  
      - or you can download the installer from andromeda: `\\andromeda\share1\aerial_robot\software`
-- **Change configuration** as shown in following image: 
-     1.  `Accumulation`: 256
-     2.  `Oversmapling`: 8
-     3.  `Measurement Rate`: 25.2Hz
-     4.  Click the `green check` to apply the change.
+- **Change configuration**:
+     1.  configuration mode: `Device\Configuration\Acquisition`
+     2.  `Accumulation`: 256
+     3.  `Oversmapling`: 8
+     4.  `Measurement Rate`: 25.2Hz
+     5.  Click the `green check` to apply the change.
 
 ### GPS:
 we use [blox NEO-M8N series](https://www.u-blox.com/ja/product/neo-m8-series).
