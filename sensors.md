@@ -1,5 +1,6 @@
 ### General udev setting:
 1. Execute `$ sudo udevadm info -a /dev/ttyUSBX` to get information of your device. X is your device's number. An example is following:
+  
 <details><summary>example</summary><div>
 
 ```
@@ -111,7 +112,9 @@ and the attributes from one single parent device.
     ATTRS{driver_override}=="(null)"
     ATTRS{hsic_power}=="0"
 ```
+
 </div></details>
+
 
 2. Create `99-aerial-robot-dev.rules` at `/etc/udev/rules.d/` as follows:
 ```
@@ -131,8 +134,10 @@ Then reboot your device.
 ------------
 
 ### LeddarOne 
-- **Document**： https://www.robotshop.com/media/files/pdf2/rb-led-02-04_-_54a0025-2_leddar_one_user_guide_-_2016-09-01.pdf
--  **Download**: 
+- **Product**： https://www.robotshop.com/media/files/pdf2/rb-led-02-04_-_54a0025-2_leddar_one_user_guide_-_2016-09-01.pdf
+- **Pin assignment**: `GND(1), IRQ, Supply(5V), Rx, Tx, Reset`
+  
+- **Download**: 
      - installer: `LeddarOneInstaller`
      - download from website: https://support.leddartech.com/ (please registration first)  
      - or you can download the installer from andromeda: `\\andromeda\share1\aerial_robot\software`
@@ -141,24 +146,34 @@ Then reboot your device.
      2.  `Accumulation`: 256
      3.  `Oversmapling`: 8
      4.  `Measurement Rate`: 25.2Hz
-     5.  Click the `green check` to apply the change.
+     5.  Click the `green ✔` to apply the change.
 
 -------------------
 
 ### GPS
-we use [blox NEO-M8N series](https://www.u-blox.com/ja/product/neo-m8-series).
-The specific product is [UBLOXマイクロM8N GPSコンパスモジュール](https://hobbyking.com/jp_jp/ublox-micro-m8n-gps-compass-module-1pc.html)
-But, the this one would be better:[コンパスとUbloxネオM8N GPS](https://hobbyking.com/jp_jp/ublox-neo-m8n-gps-with-compass.html)
+- **Product**:  [UBLOX M8N GPS-Compass Module](https://hobbyking.com/jp_jp/ublox-micro-m8n-gps-compass-module-1pc.html)
+- **Core Chip**: [blox NEO-M8N series](https://www.u-blox.com/ja/product/neo-m8-series)
+- **Pin assignment**: `I2C SLC(RED,COMPASS), I2C SDA(COMPASS), VCC (5V) RX, TX, GNG`
+- **Download**: 
+     - installer: `u-center`
+     - download from website: https://www.u-blox.com/ja/product/u-center-windows
+     - or you can download the installer from andromeda: `\\andromeda\share1\aerial_robot\software`
 
-About ``` UBLOXマイクロM8N GPSコンパスモジュール ```
-```
-I2C SLC(RED,COMPASS), I2C SDA(COMPASS), VCC (5V) RX, TX, GNG
-```
-Use [u-center](https://www.u-blox.com/ja/product/u-center-windows) to reconfigure the u-blox module.
-Please check following images to find the correct configuration.
-![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox1.png) 
-![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox2.png) 
-![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox3.png) 
+- **Change configuration**:
+   1. **note**: please click `send` to apply the change every time:
+   2. Rates: 
+        - Time Source: `1-GPS time`
+        - Measurement Period: `100[ms]`(**important!**)
+      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox1.png) 
+   3. UBX-CFG(Config)-MSG(Messages)
+        - Message: `01-07 NAV-PVT` 
+          UART1:   check `☑`(i.e., 1)
+        - Message: `01-06 NAV-SOL`
+          UART1:   uncheck `☑`(i.e., 0)
+      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox3.png) 
+   4. UBX-CFG(Config)-PRT(Ports)
+        - Baudrate: `19200`
+      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox2.png) 
 
 ---------------------
 
