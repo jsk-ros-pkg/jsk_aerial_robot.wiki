@@ -142,11 +142,12 @@ Then reboot your device.
      - download from website: https://support.leddartech.com/ (please registration first)  
      - or you can download the installer from andromeda: `\\andromeda\share1\aerial_robot\software`
 - **Change configuration**:
-     1.  configuration mode: `Device\Configuration\Acquisition`
-     2.  `Accumulation`: 256
-     3.  `Oversmapling`: 8
-     4.  `Measurement Rate`: 25.2Hz
-     5.  Click the `green ✔` to apply the change.
+     1. Use following uart-usb cable to connect with sensor module:
+     2.  configuration mode: `Device\Configuration\Acquisition`
+     3.  `Accumulation`: 256
+     4.  `Oversmapling`: 8
+     5.  `Measurement Rate`: 25.2Hz
+     6.  Click the `green ✔` to apply the change.
 
 -------------------
 
@@ -160,18 +161,20 @@ Then reboot your device.
      - or you can download the installer from andromeda: `\\andromeda\share1\aerial_robot\software`
 
 - **Change configuration**:
-   1. **note**: please click `send` to apply the change every time:
-   2. Rates: 
+   1. Use following uart-usb cable to connect with sensor module:
+
+   2. **note**: please click `send` to apply the change every time:
+   3. Rates: 
         - Time Source: `1-GPS time`
         - Measurement Period: `100[ms]`(**important!**)
       ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox1.png) 
-   3. UBX-CFG(Config)-MSG(Messages)
+   4. UBX-CFG(Config)-MSG(Messages)
         - Message: `01-07 NAV-PVT` 
           UART1:   check `☑`(i.e., 1)
         - Message: `01-06 NAV-SOL`
           UART1:   uncheck `☑`(i.e., 0)
       ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox3.png) 
-   4. UBX-CFG(Config)-PRT(Ports)
+   5. UBX-CFG(Config)-PRT(Ports)
         - Baudrate: `19200`
       ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox2.png) 
 
