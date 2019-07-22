@@ -136,18 +136,25 @@ Then reboot your device.
 ### LeddarOne 
 - **Product**： https://www.robotshop.com/media/files/pdf2/rb-led-02-04_-_54a0025-2_leddar_one_user_guide_-_2016-09-01.pdf
 - **Pin assignment**: `GND(1), IRQ, Supply(5V), Rx, Tx, Reset`
-  
 - **Download**: 
      - installer: `LeddarOneInstaller`
      - download from website: https://support.leddartech.com/ (please registration first)  
      - or you can download the installer from andromeda: `\\andromeda\share1\aerial_robot\software`
+
 - **Change configuration**:
-     1. Use following uart-usb cable to connect with sensor module:
-     2.  configuration mode: `Device\Configuration\Acquisition`
-     3.  `Accumulation`: 256
-     4.  `Oversmapling`: 8
-     5.  `Measurement Rate`: 25.2Hz
-     6.  Click the `green ✔` to apply the change.
+
+<details><summary>instruction</summary><div>
+
+   1. Use following uart-usb cable to connect with sensor module:
+        ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_cable.jpg) 
+   2.  configuration mode: `Device\Configuration\Acquisition`:
+        ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_config.png) 
+   3.  `Accumulation`: 256
+   4.  `Oversmapling`: 8
+   5.  `Measurement Rate`: 25.2Hz
+   6.  Click the `green ✔` to apply the change.
+
+</div></details>
 
 -------------------
 
@@ -161,22 +168,30 @@ Then reboot your device.
      - or you can download the installer from andromeda: `\\andromeda\share1\aerial_robot\software`
 
 - **Change configuration**:
-   1. Use following uart-usb cable to connect with sensor module:
 
+<details><summary>instruction</summary><div>
+
+   1. Use following uart-usb cable to connect with sensor module:
+      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cable.jpg) 
    2. **note**: please click `send` to apply the change every time:
    3. Rates: 
         - Time Source: `1-GPS time`
         - Measurement Period: `100[ms]`(**important!**)
-      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox1.png) 
+      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cfg_rate.png) 
    4. UBX-CFG(Config)-MSG(Messages)
         - Message: `01-07 NAV-PVT` 
           UART1:   check `☑`(i.e., 1)
         - Message: `01-06 NAV-SOL`
           UART1:   uncheck `☑`(i.e., 0)
-      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox3.png) 
+      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cfg_msg.png) 
    5. UBX-CFG(Config)-PRT(Ports)
         - Baudrate: `19200`
-      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox2.png) 
+      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cfg_port.png) 
+   6. UBX-CFG(Config)-CFG(Configuration)
+        - Check `Save current configuration` and Click `Send`
+      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cfg_save.png) 
+
+</div></details>
 
 ---------------------
 
