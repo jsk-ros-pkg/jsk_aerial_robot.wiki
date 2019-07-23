@@ -156,6 +156,20 @@ Then reboot your device.
 
 </div></details>
 
+- Connection examples:
+
+<details><summary>examples</summary><div>
+
+    1. Jetson TX2 Orbitty Carrier
+       - pinout assignment: please check  P.11 of [this datasheet](http://connecttech.com/pdf/CTIM-ASG003_Manual.pdf)
+       - connection: please use UART1 `2,5,6,20`.  Leadderone -> PC:  1->(GND, black)->20, 3->(5V,red)->2, 4->(Rx,orange, Tx)->5, 5->(Tx,yellow,Rx)->6
+       - create the symbolic link to `leddarone` by adding following to `/etc/udev/rules.d/99-aerial-robot-dev.rules`:
+         ```
+         KERNEL=="ttyUSB*", SYMLINK+="leddarone"
+         ```
+
+</div></details>
+
 -------------------
 
 ### GPS
