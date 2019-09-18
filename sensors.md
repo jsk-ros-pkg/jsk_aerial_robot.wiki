@@ -167,6 +167,14 @@ Then reboot your device.
          ```
          KERNEL=="ttyUSB*", SYMLINK+="leddarone"
          ```
+    2. Intel upbaord
+       - pinout assignment: please check   [this datasheet](https://software.intel.com/en-us/articles/robotics-development-kit-blink-led-tutorial)
+       - connection: 
+           ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_config.png) 
+       - create the symbolic link to `leddarone` by adding following to `/etc/udev/rules.d/99-aerial-robot-dev.rules`:
+         ```
+         KERNEL=="ttyAMA0*", SYMLINK+="leddarone"
+         ```
 
 </div></details>
 
