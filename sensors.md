@@ -171,7 +171,7 @@ Then reboot your device.
        - pinout assignment: please check [this datasheet](https://software.intel.com/en-us/articles/robotics-development-kit-blink-led-tutorial) and [this image](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_upboard_connection.png)
        - create the symbolic link to `leddarone` by adding following to `/etc/udev/rules.d/99-aerial-robot-dev.rules`:
          ```
-         KERNEL=="ttyAMA0", SYMLINK+="leddarone"
+         KERNEL=="ttyS1", SYMLINK+="leddarone"
          ```
 </div></details>
 
