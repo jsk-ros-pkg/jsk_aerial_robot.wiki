@@ -29,7 +29,7 @@ general configuration:
 ![Tmotor ESC calibration introduction file](https://github.com/tongtybj/aerial_robot/blob/master/images/tmotor_esc_calib_intro.jpg)
 4. wait for the voice info (as picture) and publish topic with pwm minimum value
 'rostopic pub -1 /pwm_test std_msgs/Float32 "data: 0.5"' (0.5 means 1000)
-5. unplugin the ESC from power cable, and start to calibrate next ESC\
-- If want to test calibration results, plugin ESC and publish topic with low pwm value:\
+5. unplugin the ESC from power cable, and start to calibrate next ESC \
+- If want to test calibration results, plugin ESC and publish topic with low pwm value: \
 	`rostopic pub -1 /pwm_test std_msgs/Float32 "data: 0.53"` (0.53 means 1060)
-
+6. repeat the process 1-5 but wait for the voice info of High Timing, to change to High Timing mode
