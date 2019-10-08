@@ -14,3 +14,6 @@ Reference: http://robotx.osaka/2018/01/05/build-ros-kinetic-opencv3-package-for-
 Reference: https://furushchev.ru/kb/2-HACKS/5-TX2-Orbitty.html
 
 **Note** : the problem of usb driver 
+
+## Realsense2
+ please follow [this tutorial](https://github.com/atinfinity/lab/wiki/librealsense-sdk-install-jetsontx2) to build [librealsense](https://github.com/IntelRealSense/librealsense)
