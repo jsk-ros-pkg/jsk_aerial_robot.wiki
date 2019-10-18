@@ -156,24 +156,25 @@ Then reboot your device.
 
 </div></details>
 
-- Connection examples:
+- **Connection examples**:
 
 <details><summary>examples</summary><div>
 
-    1. Jetson TX2 Orbitty Carrier
-       - pinout assignment: please check  P.11 of [this datasheet](http://connecttech.com/pdf/CTIM-ASG003_Manual.pdf)
-       - connection: please use UART1 `2,5,6,20`.  Leadderone -> PC:  1->(GND, black)->20, 3->(5V,red)->2, 4->(Rx,orange, Tx)->5, 5->(Tx,yellow,Rx)->6
-       - create the symbolic link to `leddarone` by adding following to `/etc/udev/rules.d/99-aerial-robot-dev.rules`:
+   1. Jetson TX2 Orbitty Carrier
+      - pinout assignment: please check  P.11 of [this datasheet](http://connecttech.com/pdf/CTIM-ASG003_Manual.pdf)
+      - connection: please use UART1 `2,5,6,20`.  Leadderone -> PC:  1->(GND, black)->20, 3->(5V,red)->2, 4->(Rx,orange, Tx)->5, 5->(Tx,yellow,Rx)->6
+      - create the symbolic link to `leddarone` by adding following to `/etc/udev/rules.d/99-aerial-robot-dev.rules`:
          ```
          KERNEL=="ttyUSB*", SYMLINK+="leddarone"
          ```
-    2. Intel upbaord
-       - pinout assignment: please check [this datasheet](https://software.intel.com/en-us/articles/robotics-development-kit-blink-led-tutorial) and [this image](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_upboard_connection.png)
-       - create the symbolic link to `leddarone` by adding following to `/etc/udev/rules.d/99-aerial-robot-dev.rules`:
-         ```
-         KERNEL=="ttyS1", SYMLINK+="leddarone"
-         ```
+   2. Intel upbaord
+      - pinout assignment: please check [this datasheet](https://software.intel.com/en-us/articles/robotics-development-kit-blink-led-tutorial) and [this image](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_upboard_connection.jpg)
+      - create the symbolic link to `leddarone` by adding following to `/etc/udev/rules.d/99-aerial-robot-dev.rules`:
+        ```
+        KERNEL=="ttyS1", SYMLINK+="leddarone"
+        ```
 </div></details>
+
 
 -------------------
 
