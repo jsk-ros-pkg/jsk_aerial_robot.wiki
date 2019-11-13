@@ -151,7 +151,7 @@ Then reboot your device.
         ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_config.png) 
    3.  `Accumulation`: 256
    4.  `Oversmapling`: 8
-   5.  `Measurement Rate`: 25.2Hz
+   5.  `Measurement Rate`: 35.2Hz
    6.  Click the `green ✔` to apply the change.
 
 </div></details>
