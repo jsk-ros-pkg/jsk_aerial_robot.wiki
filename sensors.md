@@ -171,8 +171,9 @@ Then reboot your device.
       - pinout assignment: please check [this datasheet](https://software.intel.com/en-us/articles/robotics-development-kit-blink-led-tutorial) and [this image](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_upboard_connection.jpg)
       - create the symbolic link to `leddarone` by adding following to `/etc/udev/rules.d/99-aerial-robot-dev.rules`:
         ```
-        KERNEL=="ttyS1", SYMLINK+="leddarone"
+        KERNEL=="ttyS4", SYMLINK+="leddarone"
         ```
+        **note**: two case for upboard: `/dev/ttyS1` or `/dev/ttyS4`. For new one, `/dev/ttyS4` is major:https://forum.up-community.org/discussion/3623/upboard-uart-error-initializing-uart
 </div></details>
 
 
