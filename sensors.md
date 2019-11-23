@@ -226,6 +226,10 @@ $ rosservice call /zed/reset_odometry "{}"
 ------------------------
 
 ### Realsense
+#### For X86_64 (e.g. upboard), you have to setup the udev:
+- https://github.com/IntelRealSense/librealsense/blob/master/scripts/setup_udev_rules.sh
+- `$ git clone https://github.com/IntelRealSense/librealsense.git`
+- `$ cd librealsense & ./scripts/setup_udev_rules.sh`
 #### For Nvidia Jetson TX2:
 - Please refer to [here](https://github.com/atinfinity/lab/wiki/librealsense-sdk-install-jetsontx2#%E6%9C%80%E6%96%B0%E7%89%88cmake%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB).
 #### Basic command for different sensors:
