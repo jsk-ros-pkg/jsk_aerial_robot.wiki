@@ -1,18 +1,18 @@
 ## joint servo motor
 ### dynamixel
+you can use [dynamixel_wizard2](http://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/) to set the configuration from ubuntu/windows.
 
-use protocol 2.0 \
-general configuration:
-- `baud rate: 3`
-- `return delay time: 25[ms]`
-- `operating mode: 5`
+#### motor types:
 
 * mx28AR \
-**protocol**: http://support.robotis.com/jp/product/dynamixel/mx_series/mx-28at_ar.htm \
-~~**gains**: [P: 64 (120) I: 0 D: 0]~~
+**protocol**: http://support.robotis.com/jp/product/dynamixel/mx_series/mx-28at_ar.htm 
 * xh430 \
-**protocol**: http://support.robotis.com/en/product/actuator/dynamixel_x/xh_series/xh430-w210_main.htm \
-~~**gains**: [ P: 5000 I: 100 D: 7000]~~
+**protocol**: http://support.robotis.com/en/product/actuator/dynamixel_x/xh_series/xh430-w210_main.htm 
+
+#### general configuration:
+- `baud rate: 3` (i.e., 1Mbps)
+- `return delay time: 25[ms]`
+- `operating mode: 5`
 
 ## thrust rotor 
 - motor specification measurement: See [here](https://github.com/tongtybj/aerial_robot/blob/master/aerial_robot_nerve/motor_test/README.md)
