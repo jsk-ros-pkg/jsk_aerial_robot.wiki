@@ -13,6 +13,8 @@
 https://github.com/tuw-cpsg/tuw-cpsg.github.io/tree/master/tutorials/optitrack-and-ros
 
 #### パケットが来ているか確認する方法
+`roslaunch aerial_robot_base mocap.launch`
+をしてから，
 `sudo tcpdump host [mocap ip] -i [device]`
 
 ex. `sudo tcpdump host 192.168.1.100 -i wlan0`
