@@ -36,8 +36,8 @@ $ sixad -r
 | command  | action |
 |:-:|:-:|
 | `start`| motor arming (please do this before takeoff)|
-| `corss-left + circle` | takeoff (this can be received by robot only after motor arming)|
-| `cross-right + squre`| landing|
+| `cross-left + circle` | takeoff (this can be received by robot only after motor arming)|
+| `cross-right + square`| landing|
 | `select` (short push) | force landing (without xy position control, robot will descend slowly)|
 | `select` (long push, > 2.0s) | halt (i.e. stop motor immediately )|
 | `triangle` | xy(horizontal) velocity control mode|
