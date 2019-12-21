@@ -25,8 +25,8 @@ ds4drv
 
 ### Common commands:
 #### the different key bounds of dualshock4 are:
-- `share` in dualshock4 = `start` in dualshock3
-- `options` in dualshock4 = `select` in dualshock3
+- `options` in dualshock4 = `start` in dualshock3
+- `share` in dualshock4 = `select` in dualshock3
 
 #### different commands:
 
@@ -35,8 +35,8 @@ ds4drv
 | `options`| motor arming (please do this before takeoff)|
 | `share` (short push) | force landing (without xy position control, robot will descend slowly)|
 | `share` (long push, > 2.0s) | halt (i.e. stop motor immediately )|
-| `corss-left + circle` | takeoff (this can be received by robot only after motor arming)|
-| `cross-right + squre`| landing|
+| `cross-left + circle` | takeoff (this can be received by robot only after motor arming)|
+| `cross-right + square`| landing|
 | `select` (short push) | force landing (without xy position control, robot will descend slowly)|
 | `select` (long push, > 2.0s) | halt (i.e. stop motor immediately )|
 | `triangle` | xy(horizontal) velocity control mode|
