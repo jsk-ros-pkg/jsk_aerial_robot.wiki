@@ -21,7 +21,9 @@ Press the PS button and `share` simultaneously for more than 10 second, and chec
 edit `/etc/rc.local`, and add following description before `exit 0`
 ``` 
 ds4drv 
-```### Common commands:
+```
+
+### Common commands:
 #### the different key bounds of dualshock4 are:
 - `share` in dualshock4 = `start` in dualshock3
 - `options` in dualshock4 = `select` in dualshock3
