@@ -22,7 +22,7 @@ $ sixad --start
 ```
 Press the PS button in the middle of the joystick and the connection will be activated. 
 
-### Option: start sixad on boots
+### Start sixad on boots
 edit `/etc/rc.local`, and add following description before `exit 0`
 ``` 
 sixad --start 
