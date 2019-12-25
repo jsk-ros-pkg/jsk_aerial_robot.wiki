@@ -49,7 +49,7 @@ $ sudo udevadm trigger
 </div></details>
  
 
-### Start sixad on boots (**recommendation**)
+### Start sixad on boots (**非推奨**)
 Please check the instruction of "PS4JOYドライバの自動起動設定" in [this blog](https://furushchev.ru/kb/2-HACKS/2-PS4JOY.html)
 
 ### Common commands:
