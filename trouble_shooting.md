@@ -37,4 +37,4 @@ controller10
 
 # Motion Capture
 ## estimate_mode:=1 時にfail-safe2-1(imu値が正常)
-- motion captureに必要のないrigid bodyが登録されている
+- rigid bodyという無名のアブジェクトは必ず破棄する（位置推定が振動する）
