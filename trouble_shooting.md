@@ -34,3 +34,7 @@ controller10
 - HALのバージョンを元のプロジェクトのバージョンに合わせてプロジェクトを生成する
   - 例えばneuron_f4はv1.14.0
 - 本当は最新のバージョンに合わせてこっちがプログラムを変えたほうがよい
+
+
+## estimate_mode:=1 時にfail-safe2-1(imu値が正常)
+- motion captureに必要のないrigid bodyが登録されている
