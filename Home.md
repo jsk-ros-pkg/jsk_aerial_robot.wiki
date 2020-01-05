@@ -9,6 +9,8 @@ Development of special aerial robot which has multilinked structure. \
    ## Dragon: 
    - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/master/robots/dragon/README.md)
    - special configuration: check [this page](https://github.com/tongtybj/aerial_robot/wiki/dragon).
+ ## Hydrus_Xi: 
+   - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/master/robots/hydrus_xi/README.md)
    # Teleoperation:
    - [keyboard](https://github.com/tongtybj/aerial_robot/wiki/keyboard)
    - [joystick](https://github.com/tongtybj/aerial_robot/wiki/joystick)
