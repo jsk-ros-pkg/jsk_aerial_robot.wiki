@@ -1,8 +1,6 @@
 # Introduction
 Development of special aerial robot which has multilinked structure. \
 **More Detail**: http://www.jsk.t.u-tokyo.ac.jp/research.html
-# General Configuration:
-   **configuration via rosserial**: check [this page](https://github.com/tongtybj/aerial_robot/wiki/rosserial)
 # Robots
    ## Hydrus
    - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/master/robots/hydrus/README.md)
@@ -25,6 +23,7 @@ Development of special aerial robot which has multilinked structure. \
    - motion capture: check [this page](https://github.com/tongtybj/aerial_robot/wiki/Motion-Capture)
 
 # Module
+- [spinal&neuron](https://github.com/tongtybj/aerial_robot/wiki/mcu)
 - [sensors](https://github.com/tongtybj/aerial_robot/wiki/sensors)
 - [actuators](https://github.com/tongtybj/aerial_robot/wiki/actuators)
 - [on-board processors](https://github.com/tongtybj/aerial_robot/wiki/onboard_procesors)
