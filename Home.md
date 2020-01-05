@@ -4,15 +4,17 @@ Development of special aerial robot which has multilinked structure. \
 # Robots
    ## Hydrus
    - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/master/robots/hydrus/README.md)
-   ## Dragon: 
+   ## Dragon 
    - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/master/robots/dragon/README.md)
    - special configuration: check [this page](https://github.com/tongtybj/aerial_robot/wiki/dragon).
- ## Hydrus_Xi: 
+ ## Hydrus_xi
    - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/master/robots/hydrus_xi/README.md)
-   # Teleoperation:
+  
+# Teleoperation
    - [keyboard](https://github.com/tongtybj/aerial_robot/wiki/keyboard)
    - [joystick](https://github.com/tongtybj/aerial_robot/wiki/joystick)
-   # Visualization:
+   
+# Visualization
    - [interactive marker](https://github.com/tongtybj/aerial_robot/wiki/interactive_marker)
 
 # Network
