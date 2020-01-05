@@ -5,9 +5,9 @@ Development of special aerial robot which has multilinked structure. \
    **configuration via rosserial**: check [this page](https://github.com/tongtybj/aerial_robot/wiki/rosserial)
 # Robots
    ## Hydrus
-   - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/devel/robots/hydrus/README.md)
+   - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/master/robots/hydrus/README.md)
    ## Dragon: 
-   - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/devel/robots/dragon/README.md)
+   - location and introduction: check [README.md](https://github.com/tongtybj/aerial_robot/blob/master/robots/dragon/README.md)
    - special configuration: check [this page](https://github.com/tongtybj/aerial_robot/wiki/dragon).
    # Teleoperation:
    - [keyboard](https://github.com/tongtybj/aerial_robot/wiki/keyboard)
