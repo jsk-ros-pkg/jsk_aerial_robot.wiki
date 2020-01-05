@@ -29,8 +29,10 @@ Development of special aerial robot which has multilinked structure. \
 - [actuators](https://github.com/tongtybj/aerial_robot/wiki/actuators)
 - [on-board processors](https://github.com/tongtybj/aerial_robot/wiki/onboard_procesors)
 
-# Version Management 
-- [bloom](https://github.com/tongtybj/aerial_robot/wiki/bloom)
+# CI (Continuous Integration) 
+- virtual platform: [docker](https://github.com/tongtybj/aerial_robot/wiki/docker)
+- online build & test: [Travis](https://github.com/tongtybj/aerial_robot/wiki/travis) and [rostest](https://github.com/tongtybj/aerial_robot/wiki/rostest)
+- version management: [bloom](https://github.com/tongtybj/aerial_robot/wiki/bloom)
 
 # Trouble Shooting
 - [trouble shooting](https://github.com/tongtybj/aerial_robot/wiki/trouble_shooting)
