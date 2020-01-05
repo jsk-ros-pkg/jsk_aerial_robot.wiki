@@ -14,9 +14,6 @@ Development of special aerial robot which has multilinked structure. \
    - [joystick](https://github.com/tongtybj/aerial_robot/wiki/joystick)
    # Visualization:
    - [interactive marker](https://github.com/tongtybj/aerial_robot/wiki/interactive_marker)
-# MCU development
-   - location: check [aerial_robot_nerve](https://github.com/tongtybj/aerial_robot/blob/master/aerial_robot_nerve/README.md)
-   - SDK: [True Studio](https://github.com/tongtybj/aerial_robot/wiki/MCU-development)
 
 # Network
    - communication between remote PC and on-board processor: check [this page](https://github.com/tongtybj/aerial_robot/wiki/network)
