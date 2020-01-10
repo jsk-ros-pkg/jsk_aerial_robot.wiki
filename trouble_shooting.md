@@ -38,3 +38,7 @@ controller10
 # Motion Capture
 ## estimate_mode:=1 時にfail-safe2-1(imu値が正常)
 - rigid bodyという無名のアブジェクトは必ず破棄する（位置推定が振動する）
+
+# 自己位置推定
+## VIOの性能が悪い
+- カメラの画角に何か環境以外のものが映り込んでいないか？自身のケーブルなどが映り込んでいないか？
