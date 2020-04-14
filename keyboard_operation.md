@@ -4,7 +4,7 @@
 
 ## basic usage:
  
-1. rotor arming (start to turn on the rotor): **``` r ```**
+1. rotor arming (start to turn on the rotor, but not takeoff): **``` r ```**
 2. takeoff: **``` t ```**
 3. landing: **``` l ```**
 4. rotor stop/ emergency stop: **``` h ```**
