@@ -1,6 +1,6 @@
 ## start keyboard node by following command:
 
-### ``` $rosrun dragon transformation_demo.py ```
+### ``` $rosrun aerial_robot_base keyboard_command.py ```
 
 ## basic usage:
  
