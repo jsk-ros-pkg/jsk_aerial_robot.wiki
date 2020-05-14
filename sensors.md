@@ -121,9 +121,13 @@ and the attributes from one single parent device.
 KERNEL=="ttyUSB*",  ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A907HR6F", SYMLINK+="flight_controller"
 ACTION=="add", SUBSYSTEM=="usb-serial", DRIVER=="ftdi_sio", ATTR{latency_timer}="1"
 ```
-Then reboot your device.
-
 The numbers of `idVendor`, `idProduct` and `serial` should be modified correctly referring to the result of 1.
+
+Then reload udev rules: 
+```
+$ sudo udevadm control --reload-rules && udevadm trigger
+```
+Finally, replug your device
 
 3. If you don't have permission to use `/dev/ttyUSB*`, do
 
