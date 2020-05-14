@@ -132,9 +132,6 @@ Finally, replug your device
 3. If you don't have permission to use `/dev/ttyUSB*`, do
 
 `$ sudo adduser [username] dialout`
-
-Then reboot your device.
-
 ------------
 
 ### LeddarOne 
