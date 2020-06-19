@@ -218,6 +218,15 @@ Finally, replug your device
 
 ---------------------
 
+### Magnetometer
+
+- **magnetic declination**:
+
+   - rqt: https://github.com/tongtybj/aerial_robot/pull/395
+   - search declination in different location: https://www.magnetic-declination.com/Japan/Tokyo/1348515.html
+       - Tokyo: -0.1335 rad (-7.65 deg)
+----------------------
+
 ### ZED stereo camera
 #### how to reset the visual odometry during flight:
 execute following commands in order:
