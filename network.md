@@ -20,4 +20,4 @@ There is a router connect all device (e.g. remote pc, on-board processor) as sho
 ### 2. Ad-hoc mode (Old)
 The remote pc is directly connected with on-board processor (which is the host of this ad-hoc mode). For `estimate_mode = 2`, which is the mode only depends on the motion capture, should only use this network. For instance, the current dragon robot can only use Ad-hoc mode for motion capture.
 
-**note**: related issue: https://github.com/tongtybj/aerial_robot/issues/179
+**note**: related issue: https://github.com/JSKAerialRobot/aerial_robot/issues/179
