@@ -3,7 +3,7 @@ Run `$ sudo apt install python-bloom`
 
 ## 2. Checkout to master branch (if not on master branch)
 This operation should be done in master branch because the tag should be created in the original repository.
-**Note: The commands refers `origin`, so please set `origin` remote to https://github.com/tongtybj/aerial_robot**
+**Note: The commands refers `origin`, so please set `origin` remote to https://github.com/JSKAerialRobot/aerial_robot**
 
 ## 3. Generate CHANGELOG.rst
 Run `$ catkin_generate_changelog` at root (aerial_robot/)
