@@ -148,9 +148,9 @@ Finally, replug your device
 <details><summary>instruction</summary><div>
 
    1. Use following uart-usb cable to connect with sensor module:
-        ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_cable.jpg) 
+        ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/leddarone_cable.jpg) 
    2.  configuration mode: `Device\Configuration\Acquisition`:
-        ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_config.png) 
+        ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/leddarone_config.png) 
    3.  `Accumulation`: 256
    4.  `Oversmapling`: 8
    5.  `Measurement Rate`: 35.2Hz
@@ -170,7 +170,7 @@ Finally, replug your device
          KERNEL=="ttyUSB*", SYMLINK+="leddarone"
          ```
    2. Intel upbaord
-      - pinout assignment: please check [this datasheet](https://software.intel.com/en-us/articles/robotics-development-kit-blink-led-tutorial) and [this image](https://github.com/tongtybj/aerial_robot/blob/master/images/leddarone_upboard_connection.jpg)
+      - pinout assignment: please check [this datasheet](https://software.intel.com/en-us/articles/robotics-development-kit-blink-led-tutorial) and [this image](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/leddarone_upboard_connection.jpg)
       - create the symbolic link to `leddarone` by adding following to `/etc/udev/rules.d/99-aerial-robot-dev.rules`:
         ```
         KERNEL=="ttyS4", SYMLINK+="leddarone"
@@ -195,24 +195,24 @@ Finally, replug your device
 <details><summary>instruction</summary><div>
 
    1. Use following uart-usb cable to connect with sensor module:
-      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cable.jpg) 
+      ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/gps_ublox_cable.jpg) 
    2. **note**: please click `send` to apply the change every time:
    3. Rates: 
         - Time Source: `1-GPS time`
         - Measurement Period: `100[ms]`(**important!**)
-      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cfg_rate.png) 
+      ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/gps_ublox_cfg_rate.png) 
    4. UBX-CFG(Config)-MSG(Messages)
         - Message: `01-07 NAV-PVT` 
           UART1:   check `☑`(i.e., 1)
         - Message: `01-06 NAV-SOL`
           UART1:   uncheck `☑`(i.e., 0)
-      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cfg_msg.png) 
+      ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/gps_ublox_cfg_msg.png) 
    5. UBX-CFG(Config)-PRT(Ports)
         - Baudrate: `19200`
-      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cfg_port.png) 
+      ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/gps_ublox_cfg_port.png) 
    6. UBX-CFG(Config)-CFG(Configuration)
         - Check `Save current configuration` and Click `Send`
-      ![test](https://github.com/tongtybj/aerial_robot/blob/master/images/gps_ublox_cfg_save.png) 
+      ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/gps_ublox_cfg_save.png) 
 
 </div></details>
 
@@ -222,7 +222,7 @@ Finally, replug your device
 
 - **magnetic declination**:
 
-   - rqt: https://github.com/tongtybj/aerial_robot/pull/395
+   - rqt: https://github.com/JSKAerialRobot/aerial_robot/pull/395
    - search declination in different location: https://www.magnetic-declination.com/Japan/Tokyo/1348515.html
        - Tokyo: -0.1335 rad (-7.65 deg)
 ----------------------
