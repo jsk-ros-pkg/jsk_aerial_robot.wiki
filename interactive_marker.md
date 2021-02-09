@@ -17,7 +17,7 @@ $ rosrun aerial_robot_model interactive_marker_tf_broadcaster
 ```
 
 3. manipulate in rviz:
-![interactive marker](https://github.com/tongtybj/aerial_robot/blob/interactive_marker/images/interactive_marker.gif)
+![interactive marker](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/interactive_marker.gif)
 
 ### Advanced:
 The default reference frame is called `fixed_frame`, and the target frame is assigned to `root`.
