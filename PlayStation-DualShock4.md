@@ -1,6 +1,6 @@
 
 ## PlayStation DualShock4
-![PS4joy](https://github.com/tongtybj/aerial_robot/blob/285bd9c3c5db4bf503a5ac57ff1ef97e58ad3f21/images/ps4joy.png)
+![PS4joy](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/ps4joy.png)
 
 ### Install ds4drv
 Please refer to https://github.com/chrippa/ds4drv 
@@ -13,11 +13,11 @@ $ sudo pip install ds4drv
 <details><summary>instruction</summary><div>
 
 1. Please check the Bluetooth is ON in host PC:
-![bluetooth](https://github.com/tongtybj/aerial_robot/blob/master/images/bluetooth_setting.png)
+![bluetooth](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/bluetooth_setting.png)
 2. Click **+** button:
-![bluetooth](https://github.com/tongtybj/aerial_robot/blob/master/images/ps4joy-bluetooth-pairing1.png)
+![bluetooth](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/ps4joy-bluetooth-pairing1.png)
 3. Hold **Share** + **PS button** until the LED starts blinking rapidly, then a new device **Wireless Controller** will appear. Select this new device and click "Next". Finally, this device will be paired successfully in Ubuntu:
-![bluetooth](https://github.com/tongtybj/aerial_robot/blob/master/images/ps4joy-bluetooth-pairing2.png)
+![bluetooth](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/ps4joy-bluetooth-pairing2.png)
    the controller's LED will turn in blue and  you can also find `/dev/input/js0` which is created by Bluetooth driver (**not** from ds4drv).
 4. Disconnect this device by holding only **PS button** until the LED turns off (more than 10 seconds). 
 5. run following command:
