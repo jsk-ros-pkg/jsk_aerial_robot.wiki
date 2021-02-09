@@ -4,10 +4,10 @@
 
 #### Calibration:
 1. set the THR for prim13W from 255 to 100, since the wanding ball is too small.
-![](https://github.com/JSKAerialRobot/aerial_robot/blob/images/mocap_calib1.png)
+![](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/mocap_calib1.png)
 
 2. set ground plane: 50mm
-![](https://github.com/JSKAerialRobot/aerial_robot/blob/images/mocap_calib2.png)
+![](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/mocap_calib2.png)
 
 #### How to use in ROS:
 https://github.com/tuw-cpsg/tuw-cpsg.github.io/tree/master/tutorials/optitrack-and-ros
