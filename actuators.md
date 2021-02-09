@@ -15,7 +15,7 @@ you can use [dynamixel_wizard2](http://emanual.robotis.com/docs/en/software/dyna
 - `operating mode: 5`
 
 ## thrust rotor 
-- motor specification measurement: See [here](https://github.com/tongtybj/aerial_robot/blob/master/aerial_robot_nerve/motor_test/README.md)
+- motor specification measurement: See [here](https://github.com/JSKAerialRobot/aerial_robot/blob/master/aerial_robot_nerve/motor_test/README.md)
 
 ### ESC calibration
 
@@ -26,7 +26,7 @@ you can use [dynamixel_wizard2](http://emanual.robotis.com/docs/en/software/dyna
 2. publish topic with pwm maximum value **(ESC NOT CONNECT TO Power Cable, DANGEROUS!!)**\
 `rostopic pub -1 /pwm_test std_msgs/Float32 "data: 0.95"` (0.95 means 1900)
 3. connect one ESC to respective power cable
-![Tmotor ESC calibration introduction file](https://github.com/tongtybj/aerial_robot/blob/master/images/tmotor_esc_calib_intro.jpg)
+![Tmotor ESC calibration introduction file](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/tmotor_esc_calib_intro.jpg)
 4. wait for the voice info (as picture) and publish topic with pwm minimum value
 'rostopic pub -1 /pwm_test std_msgs/Float32 "data: 0.5"' (0.5 means 1000)
 5. unplugin the ESC from power cable, and start to calibrate next ESC \
