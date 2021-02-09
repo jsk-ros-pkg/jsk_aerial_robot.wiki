@@ -1,6 +1,6 @@
 ### 1. Wifi-infra mode
 There is a router connect all device (e.g. remote pc, on-board processor) as shown in following figure.
-![](https://github.com/tongtybj/aerial_robot/blob/documentation/images/network2.jpg)
+![](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/network2.jpg)
  For `estimate_mode = 0` and `estimate_mode = 1`, which is the mode use on-board IMU for sensor fusion (kalman filter), can use this network. This mode can enable all devices connected to the internet.
 
    #### The discussion about wifi-infra mode
