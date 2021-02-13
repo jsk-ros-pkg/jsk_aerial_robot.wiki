@@ -8,7 +8,7 @@
 **note**: port can be `/dev/xxxx` other than `/dev/ttyUSB0`
 
 # Build
-- Make rosserial library for MCU: `$ rosrun spinal_ros_bridge make_libraries.py`
+- Make rosserial library for MCU: `$ rosrun spinal make_libraries.py`
 - Launch TrueSTUDIO: `$ rosrun spinal true_studio.h`
 - Build project: Press build button
 - Write firmare: connect SPINAL via ST-Link and press debug button
