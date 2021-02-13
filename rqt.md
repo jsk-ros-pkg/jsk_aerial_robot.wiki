@@ -5,11 +5,11 @@ $ roslaunch spinal_ros_bridge serial.launch
 
 # 1. IMU calibration
 
-check https://github.com/tongtybj/aerial_robot/pull/357
+check https://github.com/JSKAerialRobot/aerial_robot/pull/357
 
 # 2. Neuron calibration
 
-check https://github.com/tongtybj/aerial_robot/pull/302
+check https://github.com/JSKAerialRobot/aerial_robot/pull/302
 
 # 3. Battery voltage calibration
 ```
