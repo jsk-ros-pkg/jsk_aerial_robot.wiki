@@ -182,15 +182,15 @@ Finally, replug your device
 -------------------
 
 ### GPS
-- **Product**:  [UBLOX M8N GPS-Compass Module](https://hobbyking.com/jp_jp/ublox-micro-m8n-gps-compass-module-1pc.html)
-- **Core Chip**: [blox NEO-M8N series](https://www.u-blox.com/ja/product/neo-m8-series)
-- **Pin assignment**: `I2C SLC(RED,COMPASS), I2C SDA(COMPASS), VCC (5V) RX, TX, GNG`
-- **Download**: 
-     - installer: `u-center`
-     - download from website: https://www.u-blox.com/ja/product/u-center-windows
-     - or you can download the installer from andromeda: `\\andromeda\share1\aerial_robot\software`
-
-- **Change configuration**:
+- **new product**: Please check [PR458](https://github.com/JSKAerialRobot/aerial_robot/pull/458)
+- **legacy product**:  [UBLOX M8N GPS-Compass Module](https://hobbyking.com/jp_jp/ublox-micro-m8n-gps-compass-module-1pc.html)
+    - **Core Chip**: [blox NEO-M8N series](https://www.u-blox.com/ja/product/neo-m8-series)
+    - **Pin assignment**: `I2C SLC(RED,COMPASS), I2C SDA(COMPASS), VCC (5V) RX, TX, GNG`
+    - **Download**: 
+         - installer: `u-center`
+         - download from website: https://www.u-blox.com/ja/product/u-center-windows
+         - or you can download the installer from andromeda: `\\andromeda\share1\aerial_robot\software`
+    - **Change configuration**:
 
 <details><summary>instruction</summary><div>
 
