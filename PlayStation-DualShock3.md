@@ -9,6 +9,10 @@ $ cd qtsixa
 $ make
 $ sudo make install
 ```
+
+#### Bluetooth Problem of ubuntu 18.04
+https://www.it-swarm-ja.com/ja/bluetooth/bluetooth%e3%81%ae%e5%95%8f%e9%a1%8cubuntu-1804-lts/998312317/
+
 ### Pairing 
 Connect the controller with host PC via USB cable, and run following command:
 ```
