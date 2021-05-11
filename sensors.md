@@ -200,6 +200,7 @@ Finally, replug your device
    3. Rates: 
         - Time Source: `1-GPS time`
         - Measurement Period: `100[ms]`(**important!**)
+             - **However**, for M9 series (e.g., M9N), we need to set to 101[ms] (9.9Hz). See [this issue]( https://portal.u-blox.com/s/question/0D52p0000AOK91vCQD/can-neom9n-only-use-16-satellites-with-nav-update-rate-5hz)
       ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/gps_ublox_cfg_rate.png) 
    4. UBX-CFG(Config)-MSG(Messages)
         - Message: `01-07 NAV-PVT` 
