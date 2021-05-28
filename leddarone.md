@@ -15,7 +15,7 @@ https://www.robotshop.com/media/files/pdf2/rb-led-02-04_-_54a0025-2_leddar_one_u
 ### Change configuration
 
    1. Use following uart-usb cable to connect with sensor module:
-        ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/leddarone_cable.jpg) 
+        ![test](https://drive.google.com/uc?export=view&id=1D3EmNPNynq2g6oToaw9Ia-kfJU8gMt3K) 
    2.  configuration mode: `Device\Configuration\Acquisition`:
         ![test](https://github.com/JSKAerialRobot/aerial_robot/blob/master/images/leddarone_config.png) 
    3.  `Accumulation`: 256
