@@ -4,7 +4,8 @@
 
 ## How to create udev rules
 
-### 1. Execute `$ sudo udevadm info -a /dev/ttyUSBX` to get information of your device. X is your device's number. An example is following:
+### 1. Execute `$ sudo udevadm info -a /dev/ttyUSBX` to get information of your device. 
+`X` is your device's number. An example is following:
   
 ```
 $ sudo udevadm info -a /dev/ttyUSB0
