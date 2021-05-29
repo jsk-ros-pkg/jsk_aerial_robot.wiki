@@ -9,12 +9,12 @@
 ### 2. GPS
 #### 2.1 GPS with Magnetometer module
 
-- [Holybro M8N](https://github.com/JSKAerialRobot/aerial_robot/wiki/holybro_m8n) (deprecated)
-- [DP0105 (NEO-M9N GPS + LIS3MDL Magnetometer](https://github.com/JSKAerialRobot/aerial_robot/wiki/drotek_dp0105) (out of production)
+- [Holybro M8N](https://github.com/JSKAerialRobot/aerial_robot/wiki/Holybro-M8N) (deprecated)
+- [DP0105 (NEO-M9N GPS + LIS3MDL Magnetometer](https://github.com/JSKAerialRobot/aerial_robot/wiki/DROTEK-DP0105) (out of production)
 
 #### 2.2 RTK GPS
 
-- [Holybro M8P](https://github.com/JSKAerialRobot/aerial_robot/wiki/rtk_gps_holybro_m8p)
+- [Holybro M8P](https://github.com/JSKAerialRobot/aerial_robot/wiki/RTK-GPS-Holybro-M8P)
 
 
 ### 3. Magnetometer
@@ -31,10 +31,10 @@
 
 ### 4. VIO sensor
 
-- [Realsense T265](https://github.com/JSKAerialRobot/aerial_robot/wiki/rs_t265)
+- [Realsense T265](https://github.com/JSKAerialRobot/aerial_robot/wiki/Realsense-T265)
 
-- [ZED stereo camera](https://github.com/JSKAerialRobot/aerial_robot/wiki/zed_stereo_camera)
+- [ZED stereo camera](https://github.com/JSKAerialRobot/aerial_robot/wiki/ZED-Stereo-Camera)
 
 ### 5. RGBD sensor
 
-- [Realsense D435](https://github.com/JSKAerialRobot/aerial_robot/wiki/rs_d435)
+- [Realsense D435](https://github.com/JSKAerialRobot/aerial_robot/wiki/Realsense-D435)
