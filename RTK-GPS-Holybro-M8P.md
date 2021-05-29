@@ -29,7 +29,7 @@
 
 - [U-Center](https://www.u-blox.com/ja/product/u-center-windows) is necessary to not only change configuration, but also publish RTCM from connected base 
 station GPS module. 
-- Select proper port from the left-top "connector" icon and also the baudrate from neighboring "signal" icon. When the connection is established, the "connector" icon will turn to be green.
+- Select proper port from the left-top "connector" icon and also the baudrate (115200) from neighboring "signal" icon. When the connection is established, the "connector" icon will turn to be green.
 
 ## Publish RTCM message by U-Center
 
