@@ -28,35 +28,13 @@
    - rqt: please refer to [this PR](https://github.com/JSKAerialRobot/aerial_robot/pull/395)
    - find correct declination [here](https://www.magnetic-declination.com/Japan/Tokyo/1348515.html)
        - Tokyo: -0.1335 rad (-7.65 deg)
-----------------------
 
-### ZED stereo camera
-#### how to reset the visual odometry during flight:
-execute following commands in order:
-```
-$ rosservice call /zed/reset_tracking "{}"
-$ rosservice call /zed/reset_odometry "{}" 
-```
-------------------------
+### 4. VIO sensor
 
-### Realsense
-#### For X86_64 (e.g. upboard), you have to setup the udev:
-- https://github.com/IntelRealSense/librealsense/blob/master/scripts/setup_udev_rules.sh
-- `$ git clone https://github.com/IntelRealSense/librealsense.git`
-- `$ cd librealsense & ./scripts/setup_udev_rules.sh`
-#### For Nvidia Jetson TX2:
-- Please refer to [here](https://github.com/atinfinity/lab/wiki/librealsense-sdk-install-jetsontx2#%E6%9C%80%E6%96%B0%E7%89%88cmake%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB).
-#### Basic command for different sensors:
-  - realsense t265:
-  ```
-  $ roslaunch realsense2_camera rs_t265.launch
-  ```
-  - realsense d435/d435i:
-  
-  ```
-$ roslaunch  aerial_robot_perceptionrealsence.launch enable_pointcloud:=true aligh_depth:=false depth_registered_processing:=true alighn_depth:=true
-```
-- Plane detect:
-```
-$ roslaunch aerial_robot_perception　hydrus_ceil_detect_real.launch nodelet_manager_name:=/camera/realsense2_camera_manager launch_manager:=false cloud_input:=/camera/depth_registered/points camera_info:=/camera/depth/camera_info
-  ```
+- [Realsense T265](https://github.com/JSKAerialRobot/aerial_robot/wiki/rs_t265)
+
+- [ZED stereo camera](https://github.com/JSKAerialRobot/aerial_robot/wiki/zed_stereo_camera)
+
+### 5. RGBD sensor
+
+- [Realsense D435](https://github.com/JSKAerialRobot/aerial_robot/wiki/rs_d435)
