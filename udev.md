@@ -125,7 +125,7 @@ KERNEL=="ttyUSB*",  ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{ser
 ACTION=="add", SUBSYSTEM=="usb-serial", DRIVER=="ftdi_sio", ATTR{latency_timer}="1"
 ```
 - Line1: numbers of `idVendor`, `idProduct` and `serial` should be modified correctly referring to the result of 1.
-- Line2: configure the latency: minimum latency of 1 
+- Line2: configure the latency: minimum latency of 1. **Very Important**. Otherwise the arrival of rosserial message from spinal would be very unstable.
 
 
 ### 3. Reload udev rules: 
