@@ -81,3 +81,5 @@ The factory settings allow to publish NMEA protocol message, which should be blo
 
 TODO: add more parameters to https://github.com/tongtybj/ublox/blob/holybro_rtk_m8p/ublox_gps/config/holybro_m8p.yaml to address above issues, and test with factory settings module.
 
+## Trouble Shooting
+See [here](https://github.com/JSKAerialRobot/aerial_robot/wiki/trouble_shooting).
