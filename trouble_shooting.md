@@ -43,3 +43,24 @@ controller10
 - カメラの画角に何か環境以外のものが映り込んでいないか？自身のケーブルなどが映り込んでいないか？
 ## estimate_mode:=1 時にfail-safe2-1(imu値が正常)
 - rigid bodyという無名のオブジェクトは必ず破棄する（位置推定が振動する）
+
+# RTK-GPS
+## When RTCM does not appear
+- Check the data from GPS. `View -> Messages View -> PVT (Navigation PVT Solution)`
+  - If the values are not changing, you should reset the module (See [here](https://github.com/JSKAerialRobot/aerial_robot/wiki/trouble_shooting/_edit#how-to-reset-the-base-gps-module).)
+<img src="https://github.com/JSKAerialRobot/aerial_robot/blob/3a72a70da0cdf569c2bfd655dab8dcdc92091719/images/rtk_gps_message.png" width="800">
+
+- Check the RTCM packet is sent. `View -> Packet Console`.
+  - OK
+
+    <img src="https://github.com/JSKAerialRobot/aerial_robot/blob/3a72a70da0cdf569c2bfd655dab8dcdc92091719/images/rtk_gps_packet_valid.png" width="800">
+
+  - NG
+
+    <img src="https://github.com/JSKAerialRobot/aerial_robot/blob/3a72a70da0cdf569c2bfd655dab8dcdc92091719/images/rtk_gps_packet_invalid.png" width="800">
+
+
+## How to reset the base GPS module
+- `View -> Configuration View -> TMODE3(Time Mode 3)` and press `Send`.
+<img src="https://github.com/JSKAerialRobot/aerial_robot/blob/3a72a70da0cdf569c2bfd655dab8dcdc92091719/images/rtk_gps_how_to_reset.png" width="800">
+
