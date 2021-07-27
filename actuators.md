@@ -32,4 +32,4 @@ you can use [dynamixel_wizard2](http://emanual.robotis.com/docs/en/software/dyna
 5. unplugin the ESC from power cable, and start to calibrate next ESC \
 - If want to test calibration results, plugin ESC and publish topic with low pwm value: \
 	`rostopic pub -1 /pwm_test std_msgs/Float32 "data: 0.53"` (0.53 means 1060)
-6. repeat the process 1-5 but wait for the voice info of High Timing, to change to High Timing mode
+6. repeat the process 1-5 but wait for the voice info of High Timing, to change to **High Timing mode**
