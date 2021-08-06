@@ -11,7 +11,11 @@ check https://github.com/JSKAerialRobot/aerial_robot/pull/357
 
 check https://github.com/JSKAerialRobot/aerial_robot/pull/302
 
-# 3. Battery voltage calibration
+# 3. Servo calibration
+
+check https://github.com/JSKAerialRobot/aerial_robot/pull/416
+
+# 4. Battery voltage calibration
 ```
 $ rostopic pub -1 /set_adc_scale std_msgs/Float32 "data: 0.01265"
 ```
