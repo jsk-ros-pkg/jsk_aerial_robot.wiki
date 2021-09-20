@@ -9,7 +9,7 @@
 
 # Build
 - Make rosserial library for MCU: `$ rosrun spinal make_libraries.py`
-- Launch TrueSTUDIO: `$ rosrun spinal true_studio.h`
+- Launch TrueSTUDIO: `$ rosrun spinal cube_ide.h`
 - Build project: Press build button
 - Write firmare: connect SPINAL via ST-Link and press debug button
 
