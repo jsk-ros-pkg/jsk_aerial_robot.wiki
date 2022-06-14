@@ -4,11 +4,18 @@
 
 ### Install ds4drv
 Please refer to https://github.com/chrippa/ds4drv 
-```
-$ sudo pip install ds4drv
+```bash
+sudo pip install ds4drv
 ```
 ### Bluetooth Pairing
-**Note**: no need to connect the controller with host PC via USB cable 
+- Note1: no need to connect the controller with host PC via USB cable 
+- Note2: follow instruction of https://github.com/chrippa/ds4drv#using 
+
+#### Mode1: Raw bluetooth mode (recommended)
+
+holding Share + the PS button until the LED starts blinking rapidly
+
+#### Mode2: Hidraw mode
 
 <details><summary>instruction</summary><div>
 
@@ -46,18 +53,21 @@ $ sudo udevadm control --reload-rules
 $ sudo udevadm trigger
 ```
 
+9. start sixad on boots (**not recommend**):
+Please check the instruction of "PS4JOYドライバの自動起動設定" in [this blog](https://furushchev.ru/kb/2-HACKS/2-PS4JOY.html)
+
 </div></details>
  
 
-### Start sixad on boots (**非推奨**)
-Please check the instruction of "PS4JOYドライバの自動起動設定" in [this blog](https://furushchev.ru/kb/2-HACKS/2-PS4JOY.html)
+### How to use in ROS
+
+```bash
+roslaunch aerial_robot_base joy_stick.launch robot_name:=$ROBOT_NAME
+```
+`$ROBOT_NAME` is the name of your robot (e.g., `hydrus`, `dragon`, `hydrus_xi`)
+
 
 ### Common commands:
-#### the different key bounds of dualshock4 are:
-- `options` in dualshock4 = `start` in dualshock3
-- `share` in dualshock4 = `select` in dualshock3
-
-#### different commands:
 
 | command  | action |
 |:-:|:-:|
