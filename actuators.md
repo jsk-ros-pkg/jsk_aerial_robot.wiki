@@ -2,10 +2,11 @@
 ### dynamixel
 you can use [dynamixel_wizard2](http://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_wizard2/) to set the configuration from ubuntu/windows.
 
-*run below command if you've not been added to the group.
+*run below commands if you've not been added to the group.
 
 ```
 $ sudo adduser $USER dialout
+$ sudo reboot
 ```
 
 #### motor types:
