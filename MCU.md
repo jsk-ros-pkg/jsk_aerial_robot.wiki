@@ -1,6 +1,7 @@
 # MCU development
    - location: check [aerial_robot_nerve](https://github.com/JSKAerialRobot/aerial_robot/blob/master/aerial_robot_nerve/README.md)
-   - SDK: [True Studio](https://github.com/JSKAerialRobot/aerial_robot/wiki/MCU-development)
+   - SDK: [STM32CubeMX & STM32CubeIDE](https://github.com/JSKAerialRobot/aerial_robot/wiki/MCU-development)
+
 
 # Connection via rosserial:
 ` $ roslaunch spinal_ros_bridge serial.launch baud:=921600 port:=/dev/ttyUSB0`
