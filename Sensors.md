@@ -14,7 +14,7 @@
 
 #### 2.2 RTK GPS
 
-- [Holybro M8P](https://github.com/JSKAerialRobot/aerial_robot/wiki/RTK-GPS-Holybro-M8P)
+- [Holybro M8P/ ZED F9P](https://github.com/JSKAerialRobot/aerial_robot/wiki/RTK-GPS-Holybro-M8P)
 
 
 ### 3. Magnetometer
