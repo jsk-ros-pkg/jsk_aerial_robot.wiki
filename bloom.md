@@ -8,7 +8,8 @@ This operation should be done in master branch because the tag should be created
 ## 3. Generate CHANGELOG.rst
 Run `$ catkin_generate_changelog` at root (aerial_robot/)
 Then, you can edit each CHANGELOG.rst. Now, you shouldn't erase "forthcoming" section. It will be modified the after step.
-After that, please `git add` all CHANGELOG.rst, then `git commit`.
+After that, please `git add` all CHANGELOG.rst, then `git commit -m "update CHANGELOG.rst for all packages"
+`.
 
 **Note1: CHANGELOG.rst MUST NOT contain any 全角文字(ひらがな，カタカナ，漢字), so please use only English for commit message. In your .gitconfig, please set your username in English.**
 
