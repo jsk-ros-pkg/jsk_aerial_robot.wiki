@@ -27,7 +27,8 @@
 
    - rqt: please refer to [this PR](https://github.com/JSKAerialRobot/aerial_robot/pull/395)
    - find correct declination [here](https://www.magnetic-declination.com/Japan/Tokyo/1348515.html)
-       - Tokyo: -0.1335 rad (-7.65 deg)
+       - Tokyo: +0.1335 rad (west 7.65 deg)
+       - This means that a compass in Tokyo points 7 degrees west of true north.
 
 ### 4. VIO sensor
 
