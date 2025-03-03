@@ -13,7 +13,7 @@ $ roslaunch dragon bringup.launch real_machine:=false simulation:=false headless
 
 2. run the interactive marker
 ```
-$ rosrun aerial_robot_model interactive_marker_tf_broadcaster
+$ rosrun aerial_robot_model interactive_marker_tf_broadcaster __ns:=dragon
 ```
 
 3. manipulate in rviz:
