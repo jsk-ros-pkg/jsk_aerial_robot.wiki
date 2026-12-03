@@ -130,7 +130,7 @@ ACTION=="add", SUBSYSTEM=="usb-serial", DRIVER=="ftdi_sio", ATTR{latency_timer}=
 
 ### 3. Reload udev rules: 
 ```
-$ sudo udevadm control --reload-rules && udevadm trigger
+$ sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 ### 4. Replug your device
 you must see  the symbolic link under `/dev`, such as `/dev/flight_controller` in the above udev rule file.
